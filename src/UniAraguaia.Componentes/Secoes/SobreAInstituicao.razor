@@ -1,7 +1,7 @@
 @* "Genuinamente goiana": foto da fachada, texto e os três números principais. *@
 <section class="sec alt inst" aria-labelledby="h-sobre">
     <CabecalhoDaSecao Chapeu="@Textos.InstituicaoChapeu" Titulo="@Textos.InstituicaoTitulo" IdDoTitulo="h-sobre" />
-    <div class="a-rev"><img src="img/fachada-avenida-t10.webp" alt="@Textos.InstituicaoFotoAlternativo" loading="lazy"></div>
+    <div class="a-rev"><img src="@Imagens.FotoDaFachada" alt="@Textos.InstituicaoFotoAlternativo" loading="lazy"></div>
     <p class="a">@Textos.InstituicaoTexto</p>
     <div class="numeros">
         @foreach (var (numero, posicao) in Numeros.ComPosicao())
